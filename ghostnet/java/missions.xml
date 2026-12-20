@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<missions>
+  <mission id="1" title="Dead Drop" trace="20">
+    <briefing>A fixer left a note in the forum: "Wkh sdvvzrug lv jkrvw". It is a Caesar cipher (shift 3). What is the plain-text message's last word?</briefing>
+    <answer>ghost</answer>
+    <hint>Shift every letter back by 3.</hint>
+  </mission>
+  <mission id="2" title="Log Dive" trace="25">
+    <briefing>Server log: "user=anon_7 action=login ip=10.0.0.5 status=OK token=NIGHTFALL". What is the token?</briefing>
+    <answer>nightfall</answer>
+    <hint>Look for token=</hint>
+  </mission>
+  <mission id="3" title="Binary Whisper" trace="30">
+    <briefing>An informant sends 01001101 01001001 01010010 01001001 01001111 01001110. Decode the ASCII word.</briefing>
+    <answer>mirion</answer>
+    <hint>01001101 is 77, which is the letter M.</hint>
+  </mission>
+  <mission id="4" title="Mask Check" trace="35">
+    <briefing>You have 3 aliases: VOID, ECHO, SHADE. Your safe mask has exactly 4 letters and contains the letter V. Which one?</briefing>
+    <answer>void</answer>
+    <hint>Only two have 4 letters. One has a V.</hint>
+  </mission>
+</missions>
